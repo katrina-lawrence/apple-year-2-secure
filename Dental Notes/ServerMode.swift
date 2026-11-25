@@ -1029,9 +1029,8 @@ final class AppSessionViewModel: ObservableObject {
         }
 
         print(
-            "[HTTP DEBUG] \(request.httpMethod ?? "UNKNOWN") "
-                + "\(request.url?.absoluteString ?? "<invalid-url>") "
-                + "headers=\(request.allHTTPHeaderFields ?? [:])"
+            "[HTTP] \(request.httpMethod ?? "UNKNOWN") "
+                + "\(request.url?.absoluteString ?? "<invalid-url>")"
         )
 
         let (data, response) = try await serverSession.data(for: request)

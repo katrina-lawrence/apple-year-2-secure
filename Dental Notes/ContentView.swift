@@ -1099,11 +1099,6 @@ private struct NoteMetadataSection: View {
 
     var body: some View {
         Section("Note") {
-            LabeledContent("Note ID") {
-                Text(note.id)
-                    .font(.system(.caption, design: .monospaced))
-                    .textSelection(.enabled)
-            }
             LabeledContent("Created") {
                 Text(AppDateFormatter.display(note.createdAtUTC))
                     .multilineTextAlignment(.trailing)
