@@ -5,8 +5,8 @@ import WebKit
 // Central sanitizer entry point for user-authored note/followup HTML.
 func sanitizeDentalHTML(_ raw: String) -> String {
     do {
-        let whitelist = try Whitelist.none().addTags("b", "i", "h1")
-        return try SwiftSoup.clean(raw, whitelist) ?? escapeHTML(raw)
+        let whitelist = try Whitelist.basic().addTags("h1")
+        return try SwiftSoup.clean(raw, "https://dental.example/", whitelist) ?? escapeHTML(raw)
     } catch {
         return escapeHTML(raw)
     }

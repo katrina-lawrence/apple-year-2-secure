@@ -1028,6 +1028,12 @@ final class AppSessionViewModel: ObservableObject {
             request.setValue("Bearer \(accessToken)", forHTTPHeaderField: "Authorization")
         }
 
+        print(
+            "[HTTP DEBUG] \(request.httpMethod ?? "UNKNOWN") "
+                + "\(request.url?.absoluteString ?? "<invalid-url>") "
+                + "headers=\(request.allHTTPHeaderFields ?? [:])"
+        )
+
         let (data, response) = try await serverSession.data(for: request)
         guard let httpResponse = response as? HTTPURLResponse else {
             throw BackendError.invalidResponse

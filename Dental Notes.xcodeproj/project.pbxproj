@@ -378,8 +378,8 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/scinfu/SwiftSoup.git";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 2.7.5;
+				kind = exactVersion;
+				version = 2.14.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
