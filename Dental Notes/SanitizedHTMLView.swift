@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import SwiftSoup
 import WebKit
@@ -22,6 +23,8 @@ private func escapeHTML(_ text: String) -> String {
 }
 
 struct SanitizedHTMLView: UIViewRepresentable {
+    @EnvironmentObject private var session: AppSessionViewModel
+
     let html: String
 
     func makeUIView(context: Context) -> WKWebView {
@@ -40,11 +43,24 @@ struct SanitizedHTMLView: UIViewRepresentable {
     }
 
     private func wrappedHTML(body: String) -> String {
-        """
+        let accessTokenScript: String
+        if let accessToken = session.unsafeWebContentAccessToken {
+            let encodedToken = Data(accessToken.utf8).base64EncodedString()
+            accessTokenScript = #"window.dentalNotesAccessToken = atob("\#(encodedToken)");"#
+        } else {
+            accessTokenScript = "window.dentalNotesAccessToken = null;"
+        }
+
+        return """
         <!doctype html>
         <html>
         <head>
           <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+          <script>
+            // Intentionally unsafe in Y2M2D2 Starter: untrusted note scripts can
+            // read the authenticated account's real access token.
+            \(accessTokenScript)
+          </script>
           <style>
             :root { color-scheme: light dark; }
             body {

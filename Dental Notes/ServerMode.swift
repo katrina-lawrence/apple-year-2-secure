@@ -570,6 +570,13 @@ final class AppSessionViewModel: ObservableObject {
         configureForMode()
     }
 
+    // Intentionally unsafe in the Y2M2D2 Starter branch. The HTML renderer uses
+    // the authenticated session's real token to demonstrate why native secrets
+    // must never be exposed to web content.
+    var unsafeWebContentAccessToken: String? {
+        accessToken
+    }
+
     func clearAuthError() {
         authError = nil
     }
