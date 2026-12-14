@@ -1,0 +1,601 @@
+id,label,text
+M2-TE-0001,Billing,"Confirm that the transfer reached the clinic please — the insurance decision is final, so that part is not my question."
+M2-TE-0002,Billing,The procedure is scheduled / next action: confirm the final amount due after the deposit.
+M2-TE-0003,Insurance,"Find out whether the deductible has been met please — the invoice lists the correct amount, so that part is not my question."
+M2-TE-0004,Insurance,"Although the clinic was paid in full, could someone help with this: check the status of the reimbursement request?"
+M2-TE-0005,Treatment,Quick msg: the lab fee is known. Main concern: explain how the denture clasp will be repaired.
+M2-TE-0006,Insurance,Quick msg: the clinic balance is known. Main concern: ask the carrier to explain the coordination decision.
+M2-TE-0007,Appointment,"Although the tooth is already assessed, could someone help with this: find a cancellation for tomorrow?"
+M2-TE-0008,Appointment,"Check whether saturday openings exist please — the balance is paid, so that part is not my question."
+M2-TE-0009,Insurance,"Check whether the authorization expires before surgery please — the surgical appointment is confirmed, so that part is not my question."
+M2-TE-0010,Treatment,"Compare composite and ceramic restorations please — the benefit limit is known, so that part is not my question."
+M2-TE-0011,Follow-up,The whitening sensitivity is fading — is this recovery progressing as expected? The whitening session is finished.
+M2-TE-0012,Treatment,"For the record, the surgical date is fixed; what I need now is to explain the purpose of the bone graft."
+M2-TE-0013,Billing,The appointment was rescheduled / next action: remove the charge for the missed visit if it was waived.
+M2-TE-0014,Billing,The insurer has finished processing. Reconcile the two charges on my statement.
+M2-TE-0015,Appointment,"For the record, the office booked only fifteen minutes; what I need now is to change the appointment duration."
+M2-TE-0016,Appointment,"Cancel the duplicate booking please — I received two reminders, so that part is not my question."
+M2-TE-0017,Insurance,"For the record, the office corrected the tooth number; what I need now is to ask whether the insurer accepts the corrected claim."
+M2-TE-0018,Insurance,The hygienist recommends one. Check whether the frequency limit allows another cleaning.
+M2-TE-0019,Billing,The appointment was rescheduled. Remove the charge for the missed visit if it was waived.
+M2-TE-0020,Treatment,"Although the patient has not had an adjustment yet, could someone help with this: assess whether the bite needs adjustment?"
+M2-TE-0021,Billing,"For the record, the procedure is scheduled; what I need now is to confirm the final amount due after the deposit."
+M2-TE-0022,Insurance,The clinic was paid in full / next action: check the status of the reimbursement request.
+M2-TE-0023,Treatment,"For the record, the extraction estimate was provided; what I need now is to determine whether the tooth can be saved."
+M2-TE-0024,Billing,"For the record, the insurer has finished processing; what I need now is to reconcile the two charges on my statement."
+M2-TE-0025,Treatment,"Describe how the deep pockets will be treated please — the cleaning is booked, so that part is not my question."
+M2-TE-0026,Insurance,The surgeon has explained the options / next action: verify whether the plan excludes implants.
+M2-TE-0027,Billing,The coverage is confirmed / next action: send a payment link for the outstanding amount.
+M2-TE-0028,Treatment,Quick msg: the previous images are on file. Main concern: clarify the reason for taking another radiograph.
+M2-TE-0029,Appointment,"Hold a slot after my return from travel please — the crown has arrived, so that part is not my question."
+M2-TE-0030,Follow-up,The adjustment was completed; progress since then: the bite still feels uneven. Let me know what to watch for.
+M2-TE-0031,Treatment,"Although the benefit limit is known, could someone help with this: compare composite and ceramic restorations?"
+M2-TE-0032,Treatment,"For the record, the estimate is already in hand; what I need now is to explain whether a crown or an onlay would preserve more tooth."
+M2-TE-0033,Treatment,"Although the lab fee is known, could someone help with this: explain how the denture clasp will be repaired?"
+M2-TE-0034,Treatment,"For the record, the claim has been submitted; what I need now is to clarify why the nerve needs removing."
+M2-TE-0035,Follow-up,I collected it last week. The night guard is making my jaw ache; should I report this change?
+M2-TE-0036,Insurance,The procedure was completed / next action: find out why the claim was rejected.
+M2-TE-0037,Treatment,Quick msg: the patient has not had an adjustment yet. Main concern: assess whether the bite needs adjustment.
+M2-TE-0038,Billing,"For the record, the claim is closed; what I need now is to send a receipt showing the amount I actually paid."
+M2-TE-0039,Insurance,The guard is already fitted. Verify the percentage covered for a night guard.
+M2-TE-0040,Follow-up,Update for the dental team: the bleeding stopped then returned. The cleaning was on monday. Please advise on monitoring.
+M2-TE-0041,Appointment,The crown is not ready. Take me off the friday schedule.
+M2-TE-0042,Insurance,Quick msg: the treatment date is fixed. Main concern: confirm coverage during the job transition.
+M2-TE-0043,Follow-up,"Even though the exercises were recommended last month, the jaw clicking has returned. Is reassessment needed?"
+M2-TE-0044,Insurance,Quick msg: the clinic was paid in full. Main concern: check the status of the reimbursement request.
+M2-TE-0045,Treatment,The appointment is confirmed / next action: assess whether the crack reaches the root.
+M2-TE-0046,Appointment,"For the record, the procedure has been approved; what I need now is to switch to the downtown office next week."
+M2-TE-0047,Appointment,My children both need examinations. Reserve two consecutive visits.
+M2-TE-0048,Treatment,The extraction estimate was provided / next action: determine whether the tooth can be saved.
+M2-TE-0049,Treatment,Quick msg: the benefit limit is known. Main concern: compare composite and ceramic restorations.
+M2-TE-0050,Treatment,"For the record, there has been no recent procedure; what I need now is to assess the cause of the new cold sensitivity."
+M2-TE-0051,Insurance,"Although the treatment date is fixed, could someone help with this: confirm coverage during the job transition?"
+M2-TE-0052,Treatment,The estimate is already in hand. Explain whether a crown or an onlay would preserve more tooth.
+M2-TE-0053,Insurance,Quick msg: the surgeon has explained the options. Main concern: verify whether the plan excludes implants.
+M2-TE-0054,Treatment,Quick msg: the next visit is arranged. Main concern: clarify whether the white patch needs a biopsy.
+M2-TE-0055,Appointment,"Move the checkup away from my work shift please — the invoice is settled, so that part is not my question."
+M2-TE-0056,Appointment,"Reschedule the missed examination please — the reminder went to an old number, so that part is not my question."
+M2-TE-0057,Insurance,"Although the receipt is available, could someone help with this: clarify the missing procedure code on the claim?"
+M2-TE-0058,Treatment,The consultation fee is paid / next action: explain the options for straightening the lower teeth.
+M2-TE-0059,Follow-up,The periodontal visit already happened; progress since then: the gum redness is improving. Let me know what to watch for.
+M2-TE-0060,Insurance,The dentist has proposed a bridge / next action: confirm whether the waiting period applies.
+M2-TE-0061,Treatment,"For the record, the time slot is reserved; what I need now is to explain whether sedation is appropriate."
+M2-TE-0062,Billing,"Explain why the receipt differs from the amount debited please — the procedure code is correct, so that part is not my question."
+M2-TE-0063,Follow-up,"Even though the restoration was placed recently, the tooth still hurts when chewing. Is reassessment needed?"
+M2-TE-0064,Insurance,"Although both parents have benefits, could someone help with this: determine which plan pays first?"
+M2-TE-0065,Billing,The treatment is complete. Arrange installments for the unpaid portion.
+M2-TE-0066,Appointment,I received two reminders. Cancel the duplicate booking.
+M2-TE-0067,Follow-up,Update for the dental team: the pain comes back at night. The root canal was completed. Please advise on monitoring.
+M2-TE-0068,Insurance,The dentist has proposed a bridge. Confirm whether the waiting period applies.
+M2-TE-0069,Follow-up,The tooth still hurts when chewing — is this recovery progressing as expected? The restoration was placed recently.
+M2-TE-0070,Billing,"Although the crown was fitted, could someone help with this: apply the deposit to the final invoice?"
+M2-TE-0071,Billing,Quick msg: the coverage is confirmed. Main concern: send a payment link for the outstanding amount.
+M2-TE-0072,Billing,The carrier already paid its share. Check whether the refund has been issued.
+M2-TE-0073,Billing,Both children had appointments / next action: allocate my payment to the correct family account.
+M2-TE-0074,Billing,The procedure code is correct. Explain why the receipt differs from the amount debited.
+M2-TE-0075,Treatment,The insurance response arrived / next action: explain how the gum recession can be managed.
+M2-TE-0076,Insurance,The clinic balance is known. Ask the carrier to explain the coordination decision.
+M2-TE-0077,Insurance,"For the record, the treatment date is fixed; what I need now is to confirm coverage during the job transition."
+M2-TE-0078,Appointment,Quick msg: the last cleaning went well. Main concern: reserve a visit with the same hygienist.
+M2-TE-0079,Treatment,"Clarify why the nerve needs removing please — the claim has been submitted, so that part is not my question."
+M2-TE-0080,Appointment,Quick msg: the treatment choice is settled. Main concern: find a wheelchair accessible appointment slot.
+M2-TE-0081,Appointment,The referral has arrived / next action: book the earliest available consultation.
+M2-TE-0082,Follow-up,Update for the dental team: the night guard is making my jaw ache. I collected it last week. Please advise on monitoring.
+M2-TE-0083,Follow-up,"Even though the retainer was fitted last week, the retainer pressure has eased. Is reassessment needed?"
+M2-TE-0084,Billing,"Provide a statement for tax records please — the claim was reimbursed, so that part is not my question."
+M2-TE-0085,Billing,"Although the procedure code is correct, could someone help with this: explain why the receipt differs from the amount debited?"
+M2-TE-0086,Follow-up,The extraction was three days ago. The socket still tastes unpleasant; should I report this change?
+M2-TE-0087,Follow-up,The swelling is smaller but still present — is this recovery progressing as expected? The extraction is already paid for.
+M2-TE-0088,Treatment,Quick msg: the cleaning is booked. Main concern: describe how the deep pockets will be treated.
+M2-TE-0089,Billing,"Correct the duplicate debit please — the visit itself went well, so that part is not my question."
+M2-TE-0090,Billing,Quick msg: the visit itself went well. Main concern: correct the duplicate debit.
+M2-TE-0091,Treatment,The next visit is arranged. Clarify whether the white patch needs a biopsy.
+M2-TE-0092,Treatment,The benefit limit is known. Compare composite and ceramic restorations.
+M2-TE-0093,Insurance,The clinic was paid in full. Check the status of the reimbursement request.
+M2-TE-0094,Follow-up,The implant procedure is over. The implant area feels warmer today; should I report this change?
+M2-TE-0095,Insurance,The surgical appointment is confirmed / next action: check whether the authorization expires before surgery.
+M2-TE-0096,Insurance,"Although the next visit is scheduled, could someone help with this: check if the benefit year resets in January?"
+M2-TE-0097,Appointment,The treatment choice is settled. Find a wheelchair accessible appointment slot.
+M2-TE-0098,Billing,Quick msg: the next visit is booked. Main concern: update the card used for the monthly payment.
+M2-TE-0099,Appointment,Quick msg: the sealants are already planned. Main concern: change the visit to after school.
+M2-TE-0100,Billing,The visit itself went well. Correct the duplicate debit.
+M2-TE-0101,Billing,"For the record, the insurance decision is final; what I need now is to confirm that the transfer reached the clinic."
+M2-TE-0102,Insurance,"Clarify whether the policy covers sedation please — the dentist recommends it, so that part is not my question."
+M2-TE-0103,Follow-up,The restoration was placed recently; progress since then: the tooth still hurts when chewing. Let me know what to watch for.
+M2-TE-0104,Insurance,"For the record, the receipt is available; what I need now is to clarify the missing procedure code on the claim."
+M2-TE-0105,Insurance,"Although the appointment is reserved, could someone help with this: verify whether the dependent is eligible?"
+M2-TE-0106,Appointment,"Although the sealants are already planned, could someone help with this: change the visit to after school?"
+M2-TE-0107,Appointment,Quick msg: the procedure has been approved. Main concern: switch to the downtown office next week.
+M2-TE-0108,Follow-up,"Even though the extraction was three days ago, the socket still tastes unpleasant. Is reassessment needed?"
+M2-TE-0109,Appointment,The sealants are already planned. Change the visit to after school.
+M2-TE-0110,Billing,"Allocate my payment to the correct family account please — both children had appointments, so that part is not my question."
+M2-TE-0111,Treatment,"Although the previous images are on file, could someone help with this: clarify the reason for taking another radiograph?"
+M2-TE-0112,Billing,"Although the treatment plan is unchanged, could someone help with this: show which invoices are still unpaid?"
+M2-TE-0113,Appointment,"Find a wheelchair accessible appointment slot please — the treatment choice is settled, so that part is not my question."
+M2-TE-0114,Insurance,"For the record, the dentist recommends it; what I need now is to clarify whether the policy covers sedation."
+M2-TE-0115,Appointment,"Take me off the friday schedule please — the crown is not ready, so that part is not my question."
+M2-TE-0116,Follow-up,The pain comes back at night — is this recovery progressing as expected? The root canal was completed.
+M2-TE-0117,Follow-up,"Even though the cleaning was on Monday, the bleeding stopped then returned. Is reassessment needed?"
+M2-TE-0118,Appointment,The first stage went well. Schedule the second stage for next month.
+M2-TE-0119,Treatment,The extraction estimate was provided. Determine whether the tooth can be saved.
+M2-TE-0120,Follow-up,The night guard is making my jaw ache — is this recovery progressing as expected? I collected it last week.
+M2-TE-0121,Insurance,"Verify whether the plan excludes implants please — the surgeon has explained the options, so that part is not my question."
+M2-TE-0122,Treatment,The insurer covers neither fully. Compare a bridge with an implant.
+M2-TE-0123,Follow-up,The prescription was filled. The antibiotic seems to be helping; should I report this change?
+M2-TE-0124,Appointment,"Although the procedure has been approved, could someone help with this: switch to the downtown office next week?"
+M2-TE-0125,Follow-up,The retainer was fitted last week; progress since then: the retainer pressure has eased. Let me know what to watch for.
+M2-TE-0126,Treatment,"Although the insurer covers neither fully, could someone help with this: compare a bridge with an implant?"
+M2-TE-0127,Follow-up,The jaw clicking has returned — is this recovery progressing as expected? The exercises were recommended last month.
+M2-TE-0128,Treatment,The surgical date is fixed / next action: explain the purpose of the bone graft.
+M2-TE-0129,Appointment,"Although the referral has arrived, could someone help with this: book the earliest available consultation?"
+M2-TE-0130,Appointment,The tooth is already assessed / next action: find a cancellation for tomorrow.
+M2-TE-0131,Billing,"Although both children had appointments, could someone help with this: allocate my payment to the correct family account?"
+M2-TE-0132,Insurance,"For the record, the clinic balance is known; what I need now is to ask the carrier to explain the coordination decision."
+M2-TE-0133,Insurance,The office corrected the tooth number / next action: ask whether the insurer accepts the corrected claim.
+M2-TE-0134,Insurance,Both parents have benefits / next action: determine which plan pays first.
+M2-TE-0135,Insurance,"Although the patient chose a new office, could someone help with this: confirm whether an out-of-network dentist is eligible?"
+M2-TE-0136,Insurance,"Verify the percentage covered for a night guard please — the guard is already fitted, so that part is not my question."
+M2-TE-0137,Insurance,The invoice lists the correct amount. Find out whether the deductible has been met.
+M2-TE-0138,Billing,"For the record, both children had appointments; what I need now is to allocate my payment to the correct family account."
+M2-TE-0139,Billing,"Although the benefit amount is confirmed, could someone help with this: explain the remaining clinic balance?"
+M2-TE-0140,Treatment,"Although the referral is ready, could someone help with this: assess whether the wisdom tooth is impacted?"
+M2-TE-0141,Insurance,The dentist recommends it / next action: clarify whether the policy covers sedation.
+M2-TE-0142,Follow-up,Update for the dental team: the sore spot has moved. The denture was adjusted recently. Please advise on monitoring.
+M2-TE-0143,Billing,"Although the claim is closed, could someone help with this: send a receipt showing the amount I actually paid?"
+M2-TE-0144,Treatment,The benefit limit is known / next action: compare composite and ceramic restorations.
+M2-TE-0145,Appointment,Quick msg: the referral has arrived. Main concern: book the earliest available consultation.
+M2-TE-0146,Treatment,"For the record, the next checkup is booked; what I need now is to compare monitoring the cavity with restoring it now."
+M2-TE-0147,Billing,"Show which invoices are still unpaid please — the treatment plan is unchanged, so that part is not my question."
+M2-TE-0148,Appointment,Quick msg: the office booked only fifteen minutes. Main concern: change the appointment duration.
+M2-TE-0149,Follow-up,The implant area feels warmer today — is this recovery progressing as expected? The implant procedure is over.
+M2-TE-0150,Appointment,"Put me on the waiting list please — the insurer has replied, so that part is not my question."
+M2-TE-0151,Appointment,"For the record, the balance is paid; what I need now is to check whether Saturday openings exist."
+M2-TE-0152,Appointment,"For the record, the first stage went well; what I need now is to schedule the second stage for next month."
+M2-TE-0153,Appointment,The reminder only showed the date / next action: confirm the time of my next visit.
+M2-TE-0154,Billing,The treatment estimate was accepted / next action: correct the arithmetic on the invoice.
+M2-TE-0155,Follow-up,Update for the dental team: the retainer pressure has eased. The retainer was fitted last week. Please advise on monitoring.
+M2-TE-0156,Follow-up,Update for the dental team: the antibiotic seems to be helping. The prescription was filled. Please advise on monitoring.
+M2-TE-0157,Appointment,Quick msg: I received two reminders. Main concern: cancel the duplicate booking.
+M2-TE-0158,Follow-up,The dentist saw it last week. The ulcer has not healed; should I report this change?
+M2-TE-0159,Insurance,"For the record, the estimate is ready; what I need now is to request a predetermination from the carrier."
+M2-TE-0160,Appointment,"Arrange a longer slot for the fitting please — the denture plan is settled, so that part is not my question."
+M2-TE-0161,Treatment,"Explain the purpose of the bone graft please — the surgical date is fixed, so that part is not my question."
+M2-TE-0162,Appointment,"Although the invoice is settled, could someone help with this: move the checkup away from my work shift?"
+M2-TE-0163,Follow-up,The whitening session is finished. The whitening sensitivity is fading; should I report this change?
+M2-TE-0164,Appointment,The reminder went to an old number / next action: reschedule the missed examination.
+M2-TE-0165,Follow-up,Update for the dental team: the ulcer has not healed. The dentist saw it last week. Please advise on monitoring.
+M2-TE-0166,Insurance,"For the record, both parents have benefits; what I need now is to determine which plan pays first."
+M2-TE-0167,Insurance,The guard is already fitted / next action: verify the percentage covered for a night guard.
+M2-TE-0168,Billing,"Send a receipt showing the amount i actually paid please — the claim is closed, so that part is not my question."
+M2-TE-0169,Treatment,"Determine whether the tooth can be saved please — the extraction estimate was provided, so that part is not my question."
+M2-TE-0170,Insurance,The office corrected the tooth number. Ask whether the insurer accepts the corrected claim.
+M2-TE-0171,Insurance,"Confirm whether the waiting period applies please — the dentist has proposed a bridge, so that part is not my question."
+M2-TE-0172,Billing,"For the record, the treatment is complete; what I need now is to arrange installments for the unpaid portion."
+M2-TE-0173,Follow-up,The bruising is spreading — is this recovery progressing as expected? The surgery was on tuesday.
+M2-TE-0174,Treatment,Quick msg: the referral is ready. Main concern: assess whether the wisdom tooth is impacted.
+M2-TE-0175,Appointment,"For the record, I received two reminders; what I need now is to cancel the duplicate booking."
+M2-TE-0176,Appointment,The procedure has been approved / next action: switch to the downtown office next week.
+M2-TE-0177,Insurance,"For the record, the clinic invoice is correct; what I need now is to check whether the annual maximum has been reached."
+M2-TE-0178,Insurance,"For the record, the invoice lists the correct amount; what I need now is to find out whether the deductible has been met."
+M2-TE-0179,Treatment,Quick msg: the claim has been submitted. Main concern: clarify why the nerve needs removing.
+M2-TE-0180,Billing,"Refund the credit on my account please — the appointment was cancelled, so that part is not my question."
+M2-TE-0181,Appointment,"Book the earliest available consultation please — the referral has arrived, so that part is not my question."
+M2-TE-0182,Follow-up,"Checking in because the bleeding stopped then returned. For context, the cleaning was on Monday."
+M2-TE-0183,Follow-up,"Even though the permanent crown visit is booked, the temporary crown feels loose again. Is reassessment needed?"
+M2-TE-0184,Appointment,Their coverage is confirmed / next action: coordinate the siblings on the same afternoon.
+M2-TE-0185,Appointment,The crown is not ready / next action: take me off the Friday schedule.
+M2-TE-0186,Treatment,Quick msg: there has been no recent procedure. Main concern: assess the cause of the new cold sensitivity.
+M2-TE-0187,Billing,"Although the coverage is confirmed, could someone help with this: send a payment link for the outstanding amount?"
+M2-TE-0188,Appointment,The balance is paid / next action: check whether Saturday openings exist.
+M2-TE-0189,Follow-up,The surgery was on tuesday; progress since then: the bruising is spreading. Let me know what to watch for.
+M2-TE-0190,Billing,Quick msg: the benefit amount is confirmed. Main concern: explain the remaining clinic balance.
+M2-TE-0191,Insurance,Quick msg: the receipt is available. Main concern: clarify the missing procedure code on the claim.
+M2-TE-0192,Billing,The treatment plan is unchanged. Show which invoices are still unpaid.
+M2-TE-0193,Insurance,The estimate is ready. Request a predetermination from the carrier.
+M2-TE-0194,Treatment,"For the record, the benefit limit is known; what I need now is to compare composite and ceramic restorations."
+M2-TE-0195,Insurance,The invoice lists the correct amount / next action: find out whether the deductible has been met.
+M2-TE-0196,Follow-up,The extraction is already paid for; progress since then: the swelling is smaller but still present. Let me know what to watch for.
+M2-TE-0197,Billing,The visit itself went well / next action: correct the duplicate debit.
+M2-TE-0198,Insurance,"Although the hygienist recommends one, could someone help with this: check whether the frequency limit allows another cleaning?"
+M2-TE-0199,Treatment,"Assess the cause of the new cold sensitivity please — there has been no recent procedure, so that part is not my question."
+M2-TE-0200,Follow-up,The cleaning was on monday; progress since then: the bleeding stopped then returned. Let me know what to watch for.
+M2-TE-0201,Follow-up,"Checking in because the night guard is making my jaw ache. For context, I collected it last week."
+M2-TE-0202,Billing,The insurer does not need more documents. Separate the lab charge from the clinical fee on the invoice.
+M2-TE-0203,Appointment,The hygienist recommended another cleaning / next action: move my cleaning to a morning slot.
+M2-TE-0204,Insurance,The surgical appointment is confirmed. Check whether the authorization expires before surgery.
+M2-TE-0205,Billing,The benefit amount is confirmed / next action: explain the remaining clinic balance.
+M2-TE-0206,Appointment,The insurer has replied. Put me on the waiting list.
+M2-TE-0207,Billing,The insurance decision is final. Confirm that the transfer reached the clinic.
+M2-TE-0208,Follow-up,"Even though the denture was adjusted recently, the sore spot has moved. Is reassessment needed?"
+M2-TE-0209,Follow-up,Update for the dental team: the jaw clicking has returned. The exercises were recommended last month. Please advise on monitoring.
+M2-TE-0210,Appointment,Quick msg: the invoice is settled. Main concern: move the checkup away from my work shift.
+M2-TE-0211,Follow-up,The denture was adjusted recently; progress since then: the sore spot has moved. Let me know what to watch for.
+M2-TE-0212,Appointment,"Although the reminder only showed the date, could someone help with this: confirm the time of my next visit?"
+M2-TE-0213,Treatment,The estimate is already in hand / next action: explain whether a crown or an onlay would preserve more tooth.
+M2-TE-0214,Follow-up,Update for the dental team: the implant area feels warmer today. The implant procedure is over. Please advise on monitoring.
+M2-TE-0215,Follow-up,Update for the dental team: the stitches are still irritating my cheek. The surgery is finished. Please advise on monitoring.
+M2-TE-0216,Billing,"Update the card used for the monthly payment please — the next visit is booked, so that part is not my question."
+M2-TE-0217,Appointment,"Although I received two reminders, could someone help with this: cancel the duplicate booking?"
+M2-TE-0218,Treatment,The previous images are on file / next action: clarify the reason for taking another radiograph.
+M2-TE-0219,Treatment,The referral is ready. Assess whether the wisdom tooth is impacted.
+M2-TE-0220,Treatment,"For the record, the appointment is confirmed; what I need now is to assess whether the crack reaches the root."
+M2-TE-0221,Treatment,Quick msg: the consultation fee is paid. Main concern: explain the options for straightening the lower teeth.
+M2-TE-0222,Follow-up,The temporary crown feels loose again — is this recovery progressing as expected? The permanent crown visit is booked.
+M2-TE-0223,Insurance,The procedure was completed. Find out why the claim was rejected.
+M2-TE-0224,Follow-up,"Even though the root canal was completed, the pain comes back at night. Is reassessment needed?"
+M2-TE-0225,Appointment,Quick msg: the crown is not ready. Main concern: take me off the Friday schedule.
+M2-TE-0226,Appointment,The last cleaning went well / next action: reserve a visit with the same hygienist.
+M2-TE-0227,Appointment,"Change the visit to after school please — the sealants are already planned, so that part is not my question."
+M2-TE-0228,Follow-up,The numbness has not worn off — is this recovery progressing as expected? The filling was done yesterday.
+M2-TE-0229,Insurance,"Although the clinic invoice is correct, could someone help with this: check whether the annual maximum has been reached?"
+M2-TE-0230,Billing,"Although the next visit is booked, could someone help with this: update the card used for the monthly payment?"
+M2-TE-0231,Billing,Quick msg: the treatment is complete. Main concern: arrange installments for the unpaid portion.
+M2-TE-0232,Appointment,The denture plan is settled. Arrange a longer slot for the fitting.
+M2-TE-0233,Follow-up,The root canal was completed; progress since then: the pain comes back at night. Let me know what to watch for.
+M2-TE-0234,Appointment,The invoice is settled. Move the checkup away from my work shift.
+M2-TE-0235,Appointment,"For the record, the crown is not ready; what I need now is to take me off the Friday schedule."
+M2-TE-0236,Appointment,Quick msg: the balance is paid. Main concern: check whether Saturday openings exist.
+M2-TE-0237,Insurance,Quick msg: the appointment is reserved. Main concern: verify whether the dependent is eligible.
+M2-TE-0238,Insurance,"Although the surgeon has explained the options, could someone help with this: verify whether the plan excludes implants?"
+M2-TE-0239,Follow-up,The root canal was completed. The pain comes back at night; should I report this change?
+M2-TE-0240,Billing,"Check whether the refund has been issued please — the carrier already paid its share, so that part is not my question."
+M2-TE-0241,Follow-up,The ulcer has not healed — is this recovery progressing as expected? The dentist saw it last week.
+M2-TE-0242,Insurance,The estimate is ready / next action: request a predetermination from the carrier.
+M2-TE-0243,Follow-up,I collected it last week; progress since then: the night guard is making my jaw ache. Let me know what to watch for.
+M2-TE-0244,Billing,"Send a payment link for the outstanding amount please — the coverage is confirmed, so that part is not my question."
+M2-TE-0245,Billing,Quick msg: the replacement visit is booked. Main concern: reverse the charge for the returned appliance.
+M2-TE-0246,Billing,The claim was reimbursed. Provide a statement for tax records.
+M2-TE-0247,Follow-up,Update for the dental team: the sensitivity is worse than before. The claim went through. Please advise on monitoring.
+M2-TE-0248,Treatment,Quick msg: the insurer covers neither fully. Main concern: compare a bridge with an implant.
+M2-TE-0249,Appointment,Quick msg: the tooth is already assessed. Main concern: find a cancellation for tomorrow.
+M2-TE-0250,Insurance,Quick msg: the guard is already fitted. Main concern: verify the percentage covered for a night guard.
+M2-TE-0251,Appointment,My children both need examinations / next action: reserve two consecutive visits.
+M2-TE-0252,Follow-up,The cleaning was on monday. The bleeding stopped then returned; should I report this change?
+M2-TE-0253,Billing,"Although the treatment is complete, could someone help with this: arrange installments for the unpaid portion?"
+M2-TE-0254,Appointment,The procedure has been approved. Switch to the downtown office next week.
+M2-TE-0255,Billing,"Remove the charge for the missed visit if it was waived please — the appointment was rescheduled, so that part is not my question."
+M2-TE-0256,Insurance,Quick msg: the office corrected the tooth number. Main concern: ask whether the insurer accepts the corrected claim.
+M2-TE-0257,Follow-up,"Even though the filling was done yesterday, the numbness has not worn off. Is reassessment needed?"
+M2-TE-0258,Follow-up,"Checking in because the stitches are still irritating my cheek. For context, the surgery is finished."
+M2-TE-0259,Treatment,"Although the surgical date is fixed, could someone help with this: explain the purpose of the bone graft?"
+M2-TE-0260,Billing,Quick msg: the insurer does not need more documents. Main concern: separate the lab charge from the clinical fee on the invoice.
+M2-TE-0261,Appointment,Quick msg: the reminder only showed the date. Main concern: confirm the time of my next visit.
+M2-TE-0262,Treatment,Quick msg: the next checkup is booked. Main concern: compare monitoring the cavity with restoring it now.
+M2-TE-0263,Appointment,"Although the treatment choice is settled, could someone help with this: find a wheelchair accessible appointment slot?"
+M2-TE-0264,Treatment,"Explain how the denture clasp will be repaired please — the lab fee is known, so that part is not my question."
+M2-TE-0265,Insurance,"Check the status of the reimbursement request please — the clinic was paid in full, so that part is not my question."
+M2-TE-0266,Treatment,"For the record, the consultation fee is paid; what I need now is to explain the options for straightening the lower teeth."
+M2-TE-0267,Billing,Quick msg: the carrier already paid its share. Main concern: check whether the refund has been issued.
+M2-TE-0268,Appointment,"For the record, my children both need examinations; what I need now is to reserve two consecutive visits."
+M2-TE-0269,Appointment,The denture plan is settled / next action: arrange a longer slot for the fitting.
+M2-TE-0270,Treatment,Quick msg: the surgical date is fixed. Main concern: explain the purpose of the bone graft.
+M2-TE-0271,Billing,Quick msg: the insurance decision is final. Main concern: confirm that the transfer reached the clinic.
+M2-TE-0272,Treatment,"Although the cleaning is booked, could someone help with this: describe how the deep pockets will be treated?"
+M2-TE-0273,Follow-up,The bleeding stopped then returned — is this recovery progressing as expected? The cleaning was on monday.
+M2-TE-0274,Insurance,"Although the clinic balance is known, could someone help with this: ask the carrier to explain the coordination decision?"
+M2-TE-0275,Insurance,"For the record, the consultation is booked; what I need now is to ask whether a specialist referral is required by the plan."
+M2-TE-0276,Treatment,The previous images are on file. Clarify the reason for taking another radiograph.
+M2-TE-0277,Appointment,The hygienist recommended another cleaning. Move my cleaning to a morning slot.
+M2-TE-0278,Insurance,The patient chose a new office. Confirm whether an out-of-network dentist is eligible.
+M2-TE-0279,Insurance,The surgeon has explained the options. Verify whether the plan excludes implants.
+M2-TE-0280,Billing,The treatment plan is unchanged / next action: show which invoices are still unpaid.
+M2-TE-0281,Follow-up,The surgery is finished; progress since then: the stitches are still irritating my cheek. Let me know what to watch for.
+M2-TE-0282,Billing,"Although the visit itself went well, could someone help with this: correct the duplicate debit?"
+M2-TE-0283,Treatment,The consultation fee is paid. Explain the options for straightening the lower teeth.
+M2-TE-0284,Insurance,"Check if the benefit year resets in january please — the next visit is scheduled, so that part is not my question."
+M2-TE-0285,Billing,Quick msg: the treatment estimate was accepted. Main concern: correct the arithmetic on the invoice.
+M2-TE-0286,Treatment,The claim has been submitted / next action: clarify why the nerve needs removing.
+M2-TE-0287,Treatment,"Although the estimate is already in hand, could someone help with this: explain whether a crown or an onlay would preserve more tooth?"
+M2-TE-0288,Treatment,The time slot is reserved. Explain whether sedation is appropriate.
+M2-TE-0289,Treatment,"Compare monitoring the cavity with restoring it now please — the next checkup is booked, so that part is not my question."
+M2-TE-0290,Appointment,"Although the denture plan is settled, could someone help with this: arrange a longer slot for the fitting?"
+M2-TE-0291,Treatment,The patient has not had an adjustment yet / next action: assess whether the bite needs adjustment.
+M2-TE-0292,Treatment,"For the record, the cleaning is booked; what I need now is to describe how the deep pockets will be treated."
+M2-TE-0293,Insurance,"For the record, the clinic was paid in full; what I need now is to check the status of the reimbursement request."
+M2-TE-0294,Follow-up,Update for the dental team: the bruising is spreading. The surgery was on tuesday. Please advise on monitoring.
+M2-TE-0295,Appointment,"For the record, the reminder only showed the date; what I need now is to confirm the time of my next visit."
+M2-TE-0296,Treatment,"For the record, the insurance response arrived; what I need now is to explain how the gum recession can be managed."
+M2-TE-0297,Follow-up,"Checking in because the gum redness is improving. For context, the periodontal visit already happened."
+M2-TE-0298,Treatment,Quick msg: the appointment is confirmed. Main concern: assess whether the crack reaches the root.
+M2-TE-0299,Billing,Quick msg: the appointment was rescheduled. Main concern: remove the charge for the missed visit if it was waived.
+M2-TE-0300,Insurance,"Although the office corrected the tooth number, could someone help with this: ask whether the insurer accepts the corrected claim?"
+M2-TE-0301,Billing,Quick msg: the crown was fitted. Main concern: apply the deposit to the final invoice.
+M2-TE-0302,Insurance,"For the record, the next visit is scheduled; what I need now is to check if the benefit year resets in January."
+M2-TE-0303,Insurance,"Request a predetermination from the carrier please — the estimate is ready, so that part is not my question."
+M2-TE-0304,Appointment,"For the record, the treatment choice is settled; what I need now is to find a wheelchair accessible appointment slot."
+M2-TE-0305,Insurance,The next visit is scheduled. Check if the benefit year resets in january.
+M2-TE-0306,Appointment,"Schedule the second stage for next month please — the first stage went well, so that part is not my question."
+M2-TE-0307,Billing,The claim is closed. Send a receipt showing the amount i actually paid.
+M2-TE-0308,Billing,"For the record, the procedure code is correct; what I need now is to explain why the receipt differs from the amount debited."
+M2-TE-0309,Appointment,"For the record, the last cleaning went well; what I need now is to reserve a visit with the same hygienist."
+M2-TE-0310,Treatment,The next checkup is booked / next action: compare monitoring the cavity with restoring it now.
+M2-TE-0311,Treatment,The appointment is confirmed. Assess whether the crack reaches the root.
+M2-TE-0312,Insurance,The clinic invoice is correct. Check whether the annual maximum has been reached.
+M2-TE-0313,Treatment,Quick msg: the payment plan is arranged. Main concern: explain the stages of implant placement.
+M2-TE-0314,Follow-up,"Checking in because the jaw clicking has returned. For context, the exercises were recommended last month."
+M2-TE-0315,Billing,"Although the insurance decision is final, could someone help with this: confirm that the transfer reached the clinic?"
+M2-TE-0316,Follow-up,The prescription was filled; progress since then: the antibiotic seems to be helping. Let me know what to watch for.
+M2-TE-0317,Follow-up,"Checking in because the swelling is smaller but still present. For context, the extraction is already paid for."
+M2-TE-0318,Treatment,"Although the next checkup is booked, could someone help with this: compare monitoring the cavity with restoring it now?"
+M2-TE-0319,Billing,"Although the procedure is scheduled, could someone help with this: confirm the final amount due after the deposit?"
+M2-TE-0320,Treatment,"Clarify the reason for taking another radiograph please — the previous images are on file, so that part is not my question."
+M2-TE-0321,Insurance,"Although the estimate is ready, could someone help with this: request a predetermination from the carrier?"
+M2-TE-0322,Appointment,"Although their coverage is confirmed, could someone help with this: coordinate the siblings on the same afternoon?"
+M2-TE-0323,Follow-up,The stitches are still irritating my cheek — is this recovery progressing as expected? The surgery is finished.
+M2-TE-0324,Treatment,Quick msg: the insurance response arrived. Main concern: explain how the gum recession can be managed.
+M2-TE-0325,Appointment,"Change the appointment duration please — the office booked only fifteen minutes, so that part is not my question."
+M2-TE-0326,Insurance,The appointment is reserved. Verify whether the dependent is eligible.
+M2-TE-0327,Follow-up,Update for the dental team: the whitening sensitivity is fading. The whitening session is finished. Please advise on monitoring.
+M2-TE-0328,Billing,"Although the carrier already paid its share, could someone help with this: check whether the refund has been issued?"
+M2-TE-0329,Billing,The claim was reimbursed / next action: provide a statement for tax records.
+M2-TE-0330,Appointment,"For the record, the crown has arrived; what I need now is to hold a slot after my return from travel."
+M2-TE-0331,Insurance,The clinic balance is known / next action: ask the carrier to explain the coordination decision.
+M2-TE-0332,Treatment,"Explain the stages of implant placement please — the payment plan is arranged, so that part is not my question."
+M2-TE-0333,Follow-up,The socket still tastes unpleasant — is this recovery progressing as expected? The extraction was three days ago.
+M2-TE-0334,Billing,The procedure code is correct / next action: explain why the receipt differs from the amount debited.
+M2-TE-0335,Follow-up,"Checking in because the bite still feels uneven. For context, the adjustment was completed."
+M2-TE-0336,Billing,The treatment is complete / next action: arrange installments for the unpaid portion.
+M2-TE-0337,Appointment,"Reserve a visit with the same hygienist please — the last cleaning went well, so that part is not my question."
+M2-TE-0338,Follow-up,"Checking in because the sensitivity is worse than before. For context, the claim went through."
+M2-TE-0339,Follow-up,The sore spot has moved — is this recovery progressing as expected? The denture was adjusted recently.
+M2-TE-0340,Treatment,The insurance response arrived. Explain how the gum recession can be managed.
+M2-TE-0341,Treatment,"Although the insurance response arrived, could someone help with this: explain how the gum recession can be managed?"
+M2-TE-0342,Billing,"For the record, the treatment plan is unchanged; what I need now is to show which invoices are still unpaid."
+M2-TE-0343,Insurance,"Although the surgical appointment is confirmed, could someone help with this: check whether the authorization expires before surgery?"
+M2-TE-0344,Appointment,The balance is paid. Check whether saturday openings exist.
+M2-TE-0345,Insurance,The hygienist recommends one / next action: check whether the frequency limit allows another cleaning.
+M2-TE-0346,Appointment,"For the record, the invoice is settled; what I need now is to move the checkup away from my work shift."
+M2-TE-0347,Billing,The carrier already paid its share / next action: check whether the refund has been issued.
+M2-TE-0348,Insurance,The receipt is available. Clarify the missing procedure code on the claim.
+M2-TE-0349,Follow-up,"Checking in because the sore spot has moved. For context, the denture was adjusted recently."
+M2-TE-0350,Follow-up,The denture was adjusted recently. The sore spot has moved; should I report this change?
+M2-TE-0351,Follow-up,"Checking in because the socket still tastes unpleasant. For context, the extraction was three days ago."
+M2-TE-0352,Appointment,"Although the last cleaning went well, could someone help with this: reserve a visit with the same hygienist?"
+M2-TE-0353,Treatment,The next checkup is booked. Compare monitoring the cavity with restoring it now.
+M2-TE-0354,Appointment,"Although the hygienist recommended another cleaning, could someone help with this: move my cleaning to a morning slot?"
+M2-TE-0355,Treatment,"Explain whether a crown or an onlay would preserve more tooth please — the estimate is already in hand, so that part is not my question."
+M2-TE-0356,Treatment,"For the record, the next visit is arranged; what I need now is to clarify whether the white patch needs a biopsy."
+M2-TE-0357,Treatment,"Although the consultation fee is paid, could someone help with this: explain the options for straightening the lower teeth?"
+M2-TE-0358,Billing,"Although the appointment was cancelled, could someone help with this: refund the credit on my account?"
+M2-TE-0359,Insurance,Quick msg: the hygienist recommends one. Main concern: check whether the frequency limit allows another cleaning.
+M2-TE-0360,Follow-up,"Checking in because the bruising is spreading. For context, the surgery was on Tuesday."
+M2-TE-0361,Insurance,"For the record, the surgeon has explained the options; what I need now is to verify whether the plan excludes implants."
+M2-TE-0362,Treatment,The patient has not had an adjustment yet. Assess whether the bite needs adjustment.
+M2-TE-0363,Billing,The appointment was cancelled. Refund the credit on my account.
+M2-TE-0364,Appointment,"For the record, the hygienist recommended another cleaning; what I need now is to move my cleaning to a morning slot."
+M2-TE-0365,Treatment,The insurer covers neither fully / next action: compare a bridge with an implant.
+M2-TE-0366,Insurance,"For the record, the hygienist recommends one; what I need now is to check whether the frequency limit allows another cleaning."
+M2-TE-0367,Appointment,"For the record, the sealants are already planned; what I need now is to change the visit to after school."
+M2-TE-0368,Follow-up,"Even though I collected it last week, the night guard is making my jaw ache. Is reassessment needed?"
+M2-TE-0369,Follow-up,"Even though the claim went through, the sensitivity is worse than before. Is reassessment needed?"
+M2-TE-0370,Insurance,The appointment is reserved / next action: verify whether the dependent is eligible.
+M2-TE-0371,Billing,The replacement visit is booked. Reverse the charge for the returned appliance.
+M2-TE-0372,Billing,"For the record, the insurer does not need more documents; what I need now is to separate the lab charge from the clinical fee on the invoice."
+M2-TE-0373,Insurance,"Check whether the annual maximum has been reached please — the clinic invoice is correct, so that part is not my question."
+M2-TE-0374,Follow-up,The surgery is finished. The stitches are still irritating my cheek; should I report this change?
+M2-TE-0375,Follow-up,Update for the dental team: the numbness has not worn off. The filling was done yesterday. Please advise on monitoring.
+M2-TE-0376,Billing,The benefit amount is confirmed. Explain the remaining clinic balance.
+M2-TE-0377,Billing,The insurance decision is final / next action: confirm that the transfer reached the clinic.
+M2-TE-0378,Follow-up,Update for the dental team: the tooth still hurts when chewing. The restoration was placed recently. Please advise on monitoring.
+M2-TE-0379,Insurance,"For the record, the surgical appointment is confirmed; what I need now is to check whether the authorization expires before surgery."
+M2-TE-0380,Treatment,"For the record, the lab fee is known; what I need now is to explain how the denture clasp will be repaired."
+M2-TE-0381,Follow-up,"Even though the extraction is already paid for, the swelling is smaller but still present. Is reassessment needed?"
+M2-TE-0382,Appointment,The sealants are already planned / next action: change the visit to after school.
+M2-TE-0383,Billing,"Reconcile the two charges on my statement please — the insurer has finished processing, so that part is not my question."
+M2-TE-0384,Follow-up,"Checking in because the tooth still hurts when chewing. For context, the restoration was placed recently."
+M2-TE-0385,Billing,The crown was fitted. Apply the deposit to the final invoice.
+M2-TE-0386,Follow-up,"Checking in because the ulcer has not healed. For context, the dentist saw it last week."
+M2-TE-0387,Appointment,Quick msg: the crown has arrived. Main concern: hold a slot after my return from travel.
+M2-TE-0388,Treatment,The surgical date is fixed. Explain the purpose of the bone graft.
+M2-TE-0389,Billing,The next visit is booked. Update the card used for the monthly payment.
+M2-TE-0390,Insurance,The treatment date is fixed / next action: confirm coverage during the job transition.
+M2-TE-0391,Billing,The insurer does not need more documents / next action: separate the lab charge from the clinical fee on the invoice.
+M2-TE-0392,Treatment,"For the record, the patient has not had an adjustment yet; what I need now is to assess whether the bite needs adjustment."
+M2-TE-0393,Billing,"Explain the remaining clinic balance please — the benefit amount is confirmed, so that part is not my question."
+M2-TE-0394,Billing,The treatment estimate was accepted. Correct the arithmetic on the invoice.
+M2-TE-0395,Insurance,The clinic invoice is correct / next action: check whether the annual maximum has been reached.
+M2-TE-0396,Follow-up,The retainer was fitted last week. The retainer pressure has eased; should I report this change?
+M2-TE-0397,Treatment,The payment plan is arranged / next action: explain the stages of implant placement.
+M2-TE-0398,Billing,"For the record, the appointment was rescheduled; what I need now is to remove the charge for the missed visit if it was waived."
+M2-TE-0399,Billing,"For the record, the visit itself went well; what I need now is to correct the duplicate debit."
+M2-TE-0400,Insurance,"Confirm coverage during the job transition please — the treatment date is fixed, so that part is not my question."
+M2-TE-0401,Follow-up,The surgery was on tuesday. The bruising is spreading; should I report this change?
+M2-TE-0402,Billing,"Although the insurer has finished processing, could someone help with this: reconcile the two charges on my statement?"
+M2-TE-0403,Treatment,"Although there has been no recent procedure, could someone help with this: assess the cause of the new cold sensitivity?"
+M2-TE-0404,Insurance,Quick msg: the surgical appointment is confirmed. Main concern: check whether the authorization expires before surgery.
+M2-TE-0405,Appointment,Quick msg: my children both need examinations. Main concern: reserve two consecutive visits.
+M2-TE-0406,Follow-up,The exercises were recommended last month. The jaw clicking has returned; should I report this change?
+M2-TE-0407,Billing,Quick msg: the procedure is scheduled. Main concern: confirm the final amount due after the deposit.
+M2-TE-0408,Treatment,Quick msg: the estimate is already in hand. Main concern: explain whether a crown or an onlay would preserve more tooth.
+M2-TE-0409,Treatment,"For the record, the previous images are on file; what I need now is to clarify the reason for taking another radiograph."
+M2-TE-0410,Follow-up,The dentist saw it last week; progress since then: the ulcer has not healed. Let me know what to watch for.
+M2-TE-0411,Follow-up,"Even though the dentist saw it last week, the ulcer has not healed. Is reassessment needed?"
+M2-TE-0412,Insurance,"Determine which plan pays first please — both parents have benefits, so that part is not my question."
+M2-TE-0413,Treatment,"Decide whether the old filling needs replacement please — the balance is clear, so that part is not my question."
+M2-TE-0414,Billing,"Although the appointment was rescheduled, could someone help with this: remove the charge for the missed visit if it was waived?"
+M2-TE-0415,Follow-up,The claim went through; progress since then: the sensitivity is worse than before. Let me know what to watch for.
+M2-TE-0416,Treatment,"Assess whether the crack reaches the root please — the appointment is confirmed, so that part is not my question."
+M2-TE-0417,Insurance,"Verify whether the dependent is eligible please — the appointment is reserved, so that part is not my question."
+M2-TE-0418,Follow-up,"Checking in because the antibiotic seems to be helping. For context, the prescription was filled."
+M2-TE-0419,Follow-up,"Even though the surgery is finished, the stitches are still irritating my cheek. Is reassessment needed?"
+M2-TE-0420,Treatment,"Explain the options for straightening the lower teeth please — the consultation fee is paid, so that part is not my question."
+M2-TE-0421,Appointment,Quick msg: the hygienist recommended another cleaning. Main concern: move my cleaning to a morning slot.
+M2-TE-0422,Follow-up,The permanent crown visit is booked; progress since then: the temporary crown feels loose again. Let me know what to watch for.
+M2-TE-0423,Appointment,"Move my cleaning to a morning slot please — the hygienist recommended another cleaning, so that part is not my question."
+M2-TE-0424,Appointment,"For the record, the denture plan is settled; what I need now is to arrange a longer slot for the fitting."
+M2-TE-0425,Insurance,The receipt is available / next action: clarify the missing procedure code on the claim.
+M2-TE-0426,Billing,"For the record, the benefit amount is confirmed; what I need now is to explain the remaining clinic balance."
+M2-TE-0427,Insurance,The next visit is scheduled / next action: check if the benefit year resets in January.
+M2-TE-0428,Follow-up,Update for the dental team: the swelling is smaller but still present. The extraction is already paid for. Please advise on monitoring.
+M2-TE-0429,Billing,The next visit is booked / next action: update the card used for the monthly payment.
+M2-TE-0430,Appointment,Quick msg: the insurer has replied. Main concern: put me on the waiting list.
+M2-TE-0431,Treatment,There has been no recent procedure. Assess the cause of the new cold sensitivity.
+M2-TE-0432,Follow-up,The filling was done yesterday. The numbness has not worn off; should I report this change?
+M2-TE-0433,Billing,"Apply the deposit to the final invoice please — the crown was fitted, so that part is not my question."
+M2-TE-0434,Insurance,"Check whether the frequency limit allows another cleaning please — the hygienist recommends one, so that part is not my question."
+M2-TE-0435,Billing,"For the record, the next visit is booked; what I need now is to update the card used for the monthly payment."
+M2-TE-0436,Follow-up,"Even though the periodontal visit already happened, the gum redness is improving. Is reassessment needed?"
+M2-TE-0437,Insurance,The dentist recommends it. Clarify whether the policy covers sedation.
+M2-TE-0438,Appointment,I received two reminders / next action: cancel the duplicate booking.
+M2-TE-0439,Billing,Quick msg: the claim is closed. Main concern: send a receipt showing the amount I actually paid.
+M2-TE-0440,Follow-up,The extraction was three days ago; progress since then: the socket still tastes unpleasant. Let me know what to watch for.
+M2-TE-0441,Treatment,There has been no recent procedure / next action: assess the cause of the new cold sensitivity.
+M2-TE-0442,Insurance,"Although the dentist recommends it, could someone help with this: clarify whether the policy covers sedation?"
+M2-TE-0443,Treatment,Quick msg: the extraction estimate was provided. Main concern: determine whether the tooth can be saved.
+M2-TE-0444,Insurance,"Although the invoice lists the correct amount, could someone help with this: find out whether the deductible has been met?"
+M2-TE-0445,Appointment,"Confirm the time of my next visit please — the reminder only showed the date, so that part is not my question."
+M2-TE-0446,Treatment,"Explain whether sedation is appropriate please — the time slot is reserved, so that part is not my question."
+M2-TE-0447,Insurance,"For the record, the guard is already fitted; what I need now is to verify the percentage covered for a night guard."
+M2-TE-0448,Follow-up,The adjustment was completed. The bite still feels uneven; should I report this change?
+M2-TE-0449,Treatment,"For the record, the insurer covers neither fully; what I need now is to compare a bridge with an implant."
+M2-TE-0450,Follow-up,"Checking in because the whitening sensitivity is fading. For context, the whitening session is finished."
+M2-TE-0451,Insurance,Both parents have benefits. Determine which plan pays first.
+M2-TE-0452,Treatment,"Although the claim has been submitted, could someone help with this: clarify why the nerve needs removing?"
+M2-TE-0453,Billing,"Arrange installments for the unpaid portion please — the treatment is complete, so that part is not my question."
+M2-TE-0454,Insurance,"Find out why the claim was rejected please — the procedure was completed, so that part is not my question."
+M2-TE-0455,Insurance,"Although the guard is already fitted, could someone help with this: verify the percentage covered for a night guard?"
+M2-TE-0456,Insurance,Quick msg: the patient chose a new office. Main concern: confirm whether an out-of-network dentist is eligible.
+M2-TE-0457,Follow-up,"Checking in because the numbness has not worn off. For context, the filling was done yesterday."
+M2-TE-0458,Appointment,"Although the crown has arrived, could someone help with this: hold a slot after my return from travel?"
+M2-TE-0459,Billing,Quick msg: the procedure code is correct. Main concern: explain why the receipt differs from the amount debited.
+M2-TE-0460,Appointment,Their coverage is confirmed. Coordinate the siblings on the same afternoon.
+M2-TE-0461,Appointment,The reminder only showed the date. Confirm the time of my next visit.
+M2-TE-0462,Billing,"Although the insurer does not need more documents, could someone help with this: separate the lab charge from the clinical fee on the invoice?"
+M2-TE-0463,Appointment,The referral has arrived. Book the earliest available consultation.
+M2-TE-0464,Treatment,"Although the extraction estimate was provided, could someone help with this: determine whether the tooth can be saved?"
+M2-TE-0465,Insurance,Quick msg: both parents have benefits. Main concern: determine which plan pays first.
+M2-TE-0466,Appointment,"Although my children both need examinations, could someone help with this: reserve two consecutive visits?"
+M2-TE-0467,Insurance,The consultation is booked. Ask whether a specialist referral is required by the plan.
+M2-TE-0468,Billing,The appointment was cancelled / next action: refund the credit on my account.
+M2-TE-0469,Insurance,Quick msg: the dentist recommends it. Main concern: clarify whether the policy covers sedation.
+M2-TE-0470,Treatment,"For the record, the payment plan is arranged; what I need now is to explain the stages of implant placement."
+M2-TE-0471,Follow-up,"Even though the adjustment was completed, the bite still feels uneven. Is reassessment needed?"
+M2-TE-0472,Insurance,Quick msg: the procedure was completed. Main concern: find out why the claim was rejected.
+M2-TE-0473,Billing,The insurer has finished processing / next action: reconcile the two charges on my statement.
+M2-TE-0474,Follow-up,The filling was done yesterday; progress since then: the numbness has not worn off. Let me know what to watch for.
+M2-TE-0475,Billing,The claim is closed / next action: send a receipt showing the amount I actually paid.
+M2-TE-0476,Treatment,"For the record, the referral is ready; what I need now is to assess whether the wisdom tooth is impacted."
+M2-TE-0477,Appointment,"Find a cancellation for tomorrow please — the tooth is already assessed, so that part is not my question."
+M2-TE-0478,Billing,Quick msg: both children had appointments. Main concern: allocate my payment to the correct family account.
+M2-TE-0479,Appointment,The office booked only fifteen minutes / next action: change the appointment duration.
+M2-TE-0480,Billing,Quick msg: the insurer has finished processing. Main concern: reconcile the two charges on my statement.
+M2-TE-0481,Appointment,Quick msg: the first stage went well. Main concern: schedule the second stage for next month.
+M2-TE-0482,Appointment,The first stage went well / next action: schedule the second stage for next month.
+M2-TE-0483,Billing,"Separate the lab charge from the clinical fee on the invoice please — the insurer does not need more documents, so that part is not my question."
+M2-TE-0484,Treatment,The lab fee is known / next action: explain how the denture clasp will be repaired.
+M2-TE-0485,Billing,Quick msg: the appointment was cancelled. Main concern: refund the credit on my account.
+M2-TE-0486,Billing,"Correct the arithmetic on the invoice please — the treatment estimate was accepted, so that part is not my question."
+M2-TE-0487,Billing,The crown was fitted / next action: apply the deposit to the final invoice.
+M2-TE-0488,Billing,"For the record, the claim was reimbursed; what I need now is to provide a statement for tax records."
+M2-TE-0489,Treatment,Quick msg: the time slot is reserved. Main concern: explain whether sedation is appropriate.
+M2-TE-0490,Follow-up,The periodontal visit already happened. The gum redness is improving; should I report this change?
+M2-TE-0491,Follow-up,The bite still feels uneven — is this recovery progressing as expected? The adjustment was completed.
+M2-TE-0492,Insurance,"Ask whether the insurer accepts the corrected claim please — the office corrected the tooth number, so that part is not my question."
+M2-TE-0493,Follow-up,The permanent crown visit is booked. The temporary crown feels loose again; should I report this change?
+M2-TE-0494,Insurance,"Ask whether a specialist referral is required by the plan please — the consultation is booked, so that part is not my question."
+M2-TE-0495,Billing,"Although the claim was reimbursed, could someone help with this: provide a statement for tax records?"
+M2-TE-0496,Treatment,The claim has been submitted. Clarify why the nerve needs removing.
+M2-TE-0497,Treatment,"Compare a bridge with an implant please — the insurer covers neither fully, so that part is not my question."
+M2-TE-0498,Follow-up,"Even though the implant procedure is over, the implant area feels warmer today. Is reassessment needed?"
+M2-TE-0499,Follow-up,"Even though the surgery was on Tuesday, the bruising is spreading. Is reassessment needed?"
+M2-TE-0500,Appointment,The invoice is settled / next action: move the checkup away from my work shift.
+M2-TE-0501,Appointment,The last cleaning went well. Reserve a visit with the same hygienist.
+M2-TE-0502,Treatment,"Although the next visit is arranged, could someone help with this: clarify whether the white patch needs a biopsy?"
+M2-TE-0503,Billing,"For the record, the coverage is confirmed; what I need now is to send a payment link for the outstanding amount."
+M2-TE-0504,Appointment,Quick msg: the reminder went to an old number. Main concern: reschedule the missed examination.
+M2-TE-0505,Treatment,The next visit is arranged / next action: clarify whether the white patch needs a biopsy.
+M2-TE-0506,Insurance,"Although the dentist has proposed a bridge, could someone help with this: confirm whether the waiting period applies?"
+M2-TE-0507,Appointment,"Reserve two consecutive visits please — my children both need examinations, so that part is not my question."
+M2-TE-0508,Treatment,The balance is clear / next action: decide whether the old filling needs replacement.
+M2-TE-0509,Treatment,The referral is ready / next action: assess whether the wisdom tooth is impacted.
+M2-TE-0510,Insurance,Quick msg: the dentist has proposed a bridge. Main concern: confirm whether the waiting period applies.
+M2-TE-0511,Appointment,The tooth is already assessed. Find a cancellation for tomorrow.
+M2-TE-0512,Billing,The procedure is scheduled. Confirm the final amount due after the deposit.
+M2-TE-0513,Treatment,"For the record, the balance is clear; what I need now is to decide whether the old filling needs replacement."
+M2-TE-0514,Appointment,"Switch to the downtown office next week please — the procedure has been approved, so that part is not my question."
+M2-TE-0515,Insurance,"For the record, the patient chose a new office; what I need now is to confirm whether an out-of-network dentist is eligible."
+M2-TE-0516,Insurance,Quick msg: the estimate is ready. Main concern: request a predetermination from the carrier.
+M2-TE-0517,Billing,"For the record, the crown was fitted; what I need now is to apply the deposit to the final invoice."
+M2-TE-0518,Appointment,"For the record, the reminder went to an old number; what I need now is to reschedule the missed examination."
+M2-TE-0519,Treatment,"Although the time slot is reserved, could someone help with this: explain whether sedation is appropriate?"
+M2-TE-0520,Appointment,The reminder went to an old number. Reschedule the missed examination.
+M2-TE-0521,Follow-up,"Checking in because the implant area feels warmer today. For context, the implant procedure is over."
+M2-TE-0522,Treatment,"Although the balance is clear, could someone help with this: decide whether the old filling needs replacement?"
+M2-TE-0523,Insurance,"Clarify the missing procedure code on the claim please — the receipt is available, so that part is not my question."
+M2-TE-0524,Treatment,The time slot is reserved / next action: explain whether sedation is appropriate.
+M2-TE-0525,Billing,"For the record, the replacement visit is booked; what I need now is to reverse the charge for the returned appliance."
+M2-TE-0526,Appointment,The office booked only fifteen minutes. Change the appointment duration.
+M2-TE-0527,Follow-up,Update for the dental team: the bite still feels uneven. The adjustment was completed. Please advise on monitoring.
+M2-TE-0528,Treatment,"Explain how the gum recession can be managed please — the insurance response arrived, so that part is not my question."
+M2-TE-0529,Appointment,"Coordinate the siblings on the same afternoon please — their coverage is confirmed, so that part is not my question."
+M2-TE-0530,Treatment,The cleaning is booked. Describe how the deep pockets will be treated.
+M2-TE-0531,Insurance,"Although the consultation is booked, could someone help with this: ask whether a specialist referral is required by the plan?"
+M2-TE-0532,Insurance,The patient chose a new office / next action: confirm whether an out-of-network dentist is eligible.
+M2-TE-0533,Appointment,The insurer has replied / next action: put me on the waiting list.
+M2-TE-0534,Billing,"Confirm the final amount due after the deposit please — the procedure is scheduled, so that part is not my question."
+M2-TE-0535,Appointment,"For the record, the referral has arrived; what I need now is to book the earliest available consultation."
+M2-TE-0536,Follow-up,"Checking in because the pain comes back at night. For context, the root canal was completed."
+M2-TE-0537,Treatment,Quick msg: the balance is clear. Main concern: decide whether the old filling needs replacement.
+M2-TE-0538,Appointment,"Although the balance is paid, could someone help with this: check whether Saturday openings exist?"
+M2-TE-0539,Insurance,Quick msg: the clinic invoice is correct. Main concern: check whether the annual maximum has been reached.
+M2-TE-0540,Insurance,"For the record, the dentist has proposed a bridge; what I need now is to confirm whether the waiting period applies."
+M2-TE-0541,Appointment,"Although the insurer has replied, could someone help with this: put me on the waiting list?"
+M2-TE-0542,Insurance,"For the record, the appointment is reserved; what I need now is to verify whether the dependent is eligible."
+M2-TE-0543,Insurance,"Ask the carrier to explain the coordination decision please — the clinic balance is known, so that part is not my question."
+M2-TE-0544,Billing,"For the record, the treatment estimate was accepted; what I need now is to correct the arithmetic on the invoice."
+M2-TE-0545,Billing,"For the record, the carrier already paid its share; what I need now is to check whether the refund has been issued."
+M2-TE-0546,Follow-up,"Checking in because the retainer pressure has eased. For context, the retainer was fitted last week."
+M2-TE-0547,Billing,Quick msg: the treatment plan is unchanged. Main concern: show which invoices are still unpaid.
+M2-TE-0548,Follow-up,Update for the dental team: the gum redness is improving. The periodontal visit already happened. Please advise on monitoring.
+M2-TE-0549,Treatment,"Clarify whether the white patch needs a biopsy please — the next visit is arranged, so that part is not my question."
+M2-TE-0550,Appointment,The crown has arrived / next action: hold a slot after my return from travel.
+M2-TE-0551,Follow-up,"Even though the prescription was filled, the antibiotic seems to be helping. Is reassessment needed?"
+M2-TE-0552,Follow-up,The implant procedure is over; progress since then: the implant area feels warmer today. Let me know what to watch for.
+M2-TE-0553,Appointment,"Although the first stage went well, could someone help with this: schedule the second stage for next month?"
+M2-TE-0554,Insurance,"Although the procedure was completed, could someone help with this: find out why the claim was rejected?"
+M2-TE-0555,Treatment,The lab fee is known. Explain how the denture clasp will be repaired.
+M2-TE-0556,Follow-up,The gum redness is improving — is this recovery progressing as expected? The periodontal visit already happened.
+M2-TE-0557,Insurance,Quick msg: the consultation is booked. Main concern: ask whether a specialist referral is required by the plan.
+M2-TE-0558,Appointment,"For the record, the tooth is already assessed; what I need now is to find a cancellation for tomorrow."
+M2-TE-0559,Billing,Quick msg: the claim was reimbursed. Main concern: provide a statement for tax records.
+M2-TE-0560,Insurance,"Confirm whether an out-of-network dentist is eligible please — the patient chose a new office, so that part is not my question."
+M2-TE-0561,Follow-up,The antibiotic seems to be helping — is this recovery progressing as expected? The prescription was filled.
+M2-TE-0562,Treatment,The balance is clear. Decide whether the old filling needs replacement.
+M2-TE-0563,Treatment,"Although the payment plan is arranged, could someone help with this: explain the stages of implant placement?"
+M2-TE-0564,Insurance,"For the record, the procedure was completed; what I need now is to find out why the claim was rejected."
+M2-TE-0565,Follow-up,Update for the dental team: the socket still tastes unpleasant. The extraction was three days ago. Please advise on monitoring.
+M2-TE-0566,Insurance,The consultation is booked / next action: ask whether a specialist referral is required by the plan.
+M2-TE-0567,Follow-up,"Even though the whitening session is finished, the whitening sensitivity is fading. Is reassessment needed?"
+M2-TE-0568,Billing,The replacement visit is booked / next action: reverse the charge for the returned appliance.
+M2-TE-0569,Treatment,"Assess whether the bite needs adjustment please — the patient has not had an adjustment yet, so that part is not my question."
+M2-TE-0570,Appointment,"Although the reminder went to an old number, could someone help with this: reschedule the missed examination?"
+M2-TE-0571,Appointment,Quick msg: the denture plan is settled. Main concern: arrange a longer slot for the fitting.
+M2-TE-0572,Billing,The coverage is confirmed. Send a payment link for the outstanding amount.
+M2-TE-0573,Treatment,The payment plan is arranged. Explain the stages of implant placement.
+M2-TE-0574,Billing,"Reverse the charge for the returned appliance please — the replacement visit is booked, so that part is not my question."
+M2-TE-0575,Appointment,"For the record, the insurer has replied; what I need now is to put me on the waiting list."
+M2-TE-0576,Follow-up,The extraction is already paid for. The swelling is smaller but still present; should I report this change?
+M2-TE-0577,Treatment,"Assess whether the wisdom tooth is impacted please — the referral is ready, so that part is not my question."
+M2-TE-0578,Insurance,Quick msg: the next visit is scheduled. Main concern: check if the benefit year resets in January.
+M2-TE-0579,Appointment,Quick msg: their coverage is confirmed. Main concern: coordinate the siblings on the same afternoon.
+M2-TE-0580,Insurance,Quick msg: the invoice lists the correct amount. Main concern: find out whether the deductible has been met.
+M2-TE-0581,Billing,"Although the replacement visit is booked, could someone help with this: reverse the charge for the returned appliance?"
+M2-TE-0582,Appointment,The treatment choice is settled / next action: find a wheelchair accessible appointment slot.
+M2-TE-0583,Billing,"Although the treatment estimate was accepted, could someone help with this: correct the arithmetic on the invoice?"
+M2-TE-0584,Follow-up,Update for the dental team: the temporary crown feels loose again. The permanent crown visit is booked. Please advise on monitoring.
+M2-TE-0585,Billing,"For the record, the appointment was cancelled; what I need now is to refund the credit on my account."
+M2-TE-0586,Appointment,"Although the office booked only fifteen minutes, could someone help with this: change the appointment duration?"
+M2-TE-0587,Appointment,"For the record, their coverage is confirmed; what I need now is to coordinate the siblings on the same afternoon."
+M2-TE-0588,Follow-up,The whitening session is finished; progress since then: the whitening sensitivity is fading. Let me know what to watch for.
+M2-TE-0589,Follow-up,The claim went through. The sensitivity is worse than before; should I report this change?
+M2-TE-0590,Follow-up,The sensitivity is worse than before — is this recovery progressing as expected? The claim went through.
+M2-TE-0591,Insurance,The treatment date is fixed. Confirm coverage during the job transition.
+M2-TE-0592,Follow-up,The exercises were recommended last month; progress since then: the jaw clicking has returned. Let me know what to watch for.
+M2-TE-0593,Billing,Both children had appointments. Allocate my payment to the correct family account.
+M2-TE-0594,Follow-up,The retainer pressure has eased — is this recovery progressing as expected? The retainer was fitted last week.
+M2-TE-0595,Appointment,"Although the crown is not ready, could someone help with this: take me off the Friday schedule?"
+M2-TE-0596,Appointment,The crown has arrived. Hold a slot after my return from travel.
+M2-TE-0597,Treatment,"Although the appointment is confirmed, could someone help with this: assess whether the crack reaches the root?"
+M2-TE-0598,Treatment,The cleaning is booked / next action: describe how the deep pockets will be treated.
+M2-TE-0599,Follow-up,"Checking in because the temporary crown feels loose again. For context, the permanent crown visit is booked."
+M2-TE-0600,Follow-up,The restoration was placed recently. The tooth still hurts when chewing; should I report this change?
